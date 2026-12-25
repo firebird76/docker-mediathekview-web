@@ -1,4 +1,4 @@
-FROM jlesage/baseimage-gui:debian-13-v4.15.3
+FROM jlesage/baseimage-gui:debian-13-v4.15.4
 
 ENV APP_NAME="MediathekView" \
     DISPLAY=:0 \
